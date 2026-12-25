@@ -494,21 +494,37 @@ A health-focused web application that organizes personal health information into
 
 <br>
 
+<!-- ================= GITHUB ACHIEVEMENTS ================= -->
+
 ### 🏆 GitHub Achievements
 
 <div align="center">
 
-<img width="100%" src="https://github-profile-trophy.vercel.app/?username=DipanPramanik098&theme=tokyonight&no-frame=true&no-bg=true&margin-w=10&margin-h=10&column=7" alt="GitHub Trophies"/>
+<a href="https://github.com/ryo-ma/github-profile-trophy">
+  <img
+    width="100%"
+    src="https://github-profile-trophy-kannan.vercel.app/?username=DipanPramanik098&theme=tokyonight&no-frame=true&no-bg=true&margin-w=15&margin-h=15&column=7"
+    alt="GitHub Achievements"
+  />
+</a>
 
 </div>
 
 <br>
 
+<!-- ================= CONTRIBUTION ACTIVITY ================= -->
+
 ### 📈 Contribution Activity
 
 <div align="center">
 
-<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=DipanPramanik098&bg_color=0D1117&color=94A3B8&line=22D3EE&point=A78BFA&area=true&area_color=0891B2&hide_border=true&radius=12&custom_title=Dipan's%20Contribution%20Activity" alt="GitHub Contribution Graph"/>
+<a href="https://github.com/DipanPramanik098">
+  <img
+    width="100%"
+    src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=DipanPramanik098&bg_color=0D1117&color=94A3B8&line=22D3EE&point=A78BFA&area=true&area_color=0891B2&hide_border=true&radius=12&custom_title=Contribution%20Activity"
+    alt="GitHub Contribution Activity"
+  />
+</a>
 
 </div>
 
